@@ -1,0 +1,15 @@
+* Welcome to the Heater_Project_TivaC wiki!
+
+** This is a project of heater control based on FreeRtos with TivaC
+
+*** The components required:
+
+1. TivaC 
+1. LM35 Temperature sensor Module
+1. LCD 16X2
+1. buzzer
+
+
+
+
+
